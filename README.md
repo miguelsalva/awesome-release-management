@@ -49,6 +49,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Release Management Explained: Dev To Prod Deployment Process](https://devopscube.com/release-management-explained/)
 * [Continuous Delivery Patterns and Anti-Patterns](https://continuousdelivery.com/implementing/patterns/) - Reference patterns for building reliable release pipelines.
 * [Google's Engineering Practices: Release Engineering](https://abseil.io/resources/swe-book/html/ch24.html) - Chapter from the Software Engineering at Google book.
+* [Software post-deployment checklist](https://specita.com/blog/post-deployment-checklist) - What a green deploy does and does not prove, and how to check release health.
 
 ---
 
@@ -69,6 +70,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 * [ReleaseRun](https://releaserun.com) - Track software releases, breaking changes, and EOL dates across 13+ tech stacks (Node.js, Python, Go, Kubernetes, PostgreSQL, and more). Free daily briefings and a release index.
 * [endoflife.date](https://endoflife.date/) - Quickly checks EOL dates and support cycles for software, frameworks, and operating systems.
+* [Specita](https://specita.com) - Release tracking for web, API, iOS and Android apps: links each release to its commits, CI deliveries, App Store Connect and Google Play state and Sentry health, and shows missing evidence as unknown.
 
 ### Semantic Versioning
 
