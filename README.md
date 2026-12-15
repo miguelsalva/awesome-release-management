@@ -68,6 +68,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ### Release Monitoring & EOL Tracking
 
+* [Backport Revert Alert](https://github.com/uniqueopensource/backport-revert-alert) - Read-only GitHub Action that reports which release branches received a reverted fix and which backport PRs are still open.
 * [ReleaseRun](https://releaserun.com) - Track software releases, breaking changes, and EOL dates across 13+ tech stacks (Node.js, Python, Go, Kubernetes, PostgreSQL, and more). Free daily briefings and a release index.
 * [endoflife.date](https://endoflife.date/) - Quickly checks EOL dates and support cycles for software, frameworks, and operating systems.
 * [Specita](https://specita.com) - Release tracking for web, API, iOS and Android apps: links each release to its commits, CI deliveries, App Store Connect and Google Play state and Sentry health, and shows missing evidence as unknown.
