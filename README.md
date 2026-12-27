@@ -103,6 +103,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Azure DevOps Pipelines](https://azure.microsoft.com/en-us/products/devops/pipelines) - Cloud-hosted pipelines for building, testing, and releasing software.
 * [AWS CodePipeline](https://aws.amazon.com/codepipeline/) - Fully managed continuous delivery service in AWS.
 * [Buildkite](https://buildkite.com/) - Scalable CI/CD platform that runs agents on your own infrastructure.
+* [Zipline](https://zipline.fast/) - Hosted Linux runners for GitHub Actions, for release builds and tests that need more cores; from 2 to 64 vCPU, set by the `runs-on` label.
 
 ---
 
