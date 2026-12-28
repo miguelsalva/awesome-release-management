@@ -2,6 +2,7 @@
 
 > A curated list of tools, resources, and best practices for effective and modern software release management.
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
 **Release Management** is a critical process in the software delivery lifecycle. It encompasses the planning, scheduling, coordination, and deployment of software releases across various environments. This list aims to provide developers, DevOps engineers, and release managers with high-quality resources to improve automation, reliability, traceability, and strategy in their release workflows.
 
 Inspired by [awesome](https://github.com/sindresorhus/awesome).
