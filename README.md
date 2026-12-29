@@ -1,6 +1,7 @@
 # Awesome Release Management [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of tools, resources, and best practices for effective and modern software release management.
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 
 **Release Management** is a critical process in the software delivery lifecycle. It encompasses the planning, scheduling, coordination, and deployment of software releases across various environments. This list aims to provide developers, DevOps engineers, and release managers with high-quality resources to improve automation, reliability, traceability, and strategy in their release workflows.
 
