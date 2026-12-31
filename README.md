@@ -67,6 +67,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [ReARM](https://github.com/relizaio/rearm) - Automatically versions releases using configurable versioning schemas, organizes product releases with their component releases, includes monorepo support.
 * [revdeps](https://github.com/hamarshehmhmd/revdeps) - Pre-release check for npm and PyPI libraries: runs your top dependents' test suites against the released version and your unreleased change, and reports which ones the release would break.
 
+* [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs (GitHub Action + CLI): one tag cross-builds macOS/Linux/Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 ### Release Monitoring & EOL Tracking
 
 * [Backport Revert Alert](https://github.com/uniqueopensource/backport-revert-alert) - Read-only GitHub Action that reports which release branches received a reverted fix and which backport PRs are still open.
